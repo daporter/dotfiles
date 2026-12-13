@@ -22,7 +22,9 @@ accidentally symlink them into `~/etc/...`. Always deploy them explicitly with
   to; see _Samba accounts_ below for the user setup it needs.
 - `archlinux/` — the `PostTransaction` pacman hooks
   (`/etc/pacman.d/hooks/{pacman-list,aur-list}.hook`) that regenerate the
-  package manifests under `archlinux/.NO-STOW/`.
+  package manifests under `archlinux/.NO-STOW/`, plus `bat-cache.hook`, which
+  rebuilds `~/.cache/bat` after a `bat` upgrade (a stale cache from an older
+  version makes `bat` refuse to run while custom themes exist).
 - `openssh/` — `/etc/ssh/sshd_config.d/10-local.conf`, the local `sshd` policy:
   public-key logins for `david` only, and only from the `192.168.1.0/24` home
   LAN. The authorized keys themselves are _not_ here — they are stowed from the

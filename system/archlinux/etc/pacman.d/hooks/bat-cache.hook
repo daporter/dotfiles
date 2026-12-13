@@ -1,0 +1,11 @@
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Package
+Target = bat
+
+[Action]
+Description = Rebuilding bat theme/syntax cache for david...
+When = PostTransaction
+Depends = util-linux
+Exec = /usr/bin/runuser -u david -- /usr/bin/bat cache --build
