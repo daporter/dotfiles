@@ -24,9 +24,6 @@
   "reverseWheelPaging": false,
   "hideBookshelfPageButtons": true,
   "openLastBooks": false,
-  "lastOpenBooks": [
-    "a8913f4fd0dbbfd486364399b81035b4"
-  ],
   "autoImportBooksOnOpen": false,
   "telemetryEnabled": true,
   "discordRichPresenceEnabled": false,
@@ -179,10 +176,6 @@
       "enabled": false
     }
   },
-  "lastSyncedAtBooks": 1795686858299,
-  "lastSyncedAtConfigs": 0,
-  "lastSyncedAtNotes": 0,
-  "lastSyncedAtReplicas": {},
   "syncCategories": {
     "book": true,
     "progress": true,
