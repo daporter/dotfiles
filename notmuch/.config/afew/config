@@ -34,8 +34,6 @@ folder_explicit_list =
     "gmail/[Gmail]/Sent Mail"
     gmail/[Gmail]/Spam
     gmail/[Gmail]/Starred
-    gmail/emacs-paris
-    gmail/great-conversation
     gmail/backup-reports
 folder_transforms =
     gmail/[Gmail]/Bin:deleted
@@ -43,8 +41,6 @@ folder_transforms =
     "gmail/[Gmail]/Sent Mail":sent
     gmail/[Gmail]/Spam:spam
     gmail/[Gmail]/Starred:flagged
-    gmail/emacs-paris:emacs-paris
-    gmail/great-conversation:great-conversation
     gmail/backup-reports:backup-reports
 
 # Remove the “new” tag and add the “inbox” tag to any message that isn’t
