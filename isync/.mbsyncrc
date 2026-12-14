@@ -20,7 +20,7 @@ SubFolders Verbatim
 Channel gmail
 Far :gmail-remote:
 Near :gmail-local:
-Patterns * !emacs-humanities
+Patterns *
 Create Both
 SyncState *
 Expunge Both
