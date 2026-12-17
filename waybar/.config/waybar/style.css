@@ -115,8 +115,11 @@ tooltip label {
   color: @fg3;
 }
 
+/* Filled pill, so a forgotten inhibitor (no sleep) stands out. */
 #idle_inhibitor.activated {
-  color: @green;
+  background-color: @yellow;
+  border-radius: 12px;
+  color: @bg2;
 }
 
 #pulseaudio.muted {
